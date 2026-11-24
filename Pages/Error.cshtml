@@ -1,0 +1,19 @@
+@page
+@model ErrorModel
+@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erro — Adivinhe o número</title>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true">
+</head>
+<body>
+    <main class="jogo">
+        <h1>Algo deu errado</h1>
+        <p class="descricao">Tente voltar ao início e abrir o jogo novamente.</p>
+        <a class="botao-secundario" asp-page="/Index">Voltar ao início</a>
+    </main>
+</body>
+</html>

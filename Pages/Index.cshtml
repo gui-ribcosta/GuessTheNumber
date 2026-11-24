@@ -1,0 +1,38 @@
+@page
+@model IndexModel
+@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha o nível — Adivinhe o número</title>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true">
+</head>
+<body>
+    <main class="jogo selecao">
+        <span class="etiqueta">Jogo de adivinhação</span>
+        <h1>Escolha seu desafio</h1>
+        <p class="descricao">Qual número está escondido? Escolha um nível para começar.</p>
+        <!-- Seleção visual: conecte o início da partida e os limites à sua lógica em C#. -->
+        <form method="get" asp-page="/Jogo"><fieldset class="niveis">
+            <legend>Nível de dificuldade</legend>
+            <label class="nivel facil">
+                <input type="radio" name="nivel" value="facil" checked>
+                <span class="nivel-conteudo"><strong>Fácil</strong><span>Números de 1 a 10</span><small>5 tentativas</small></span>
+            </label>
+            <label class="nivel medio">
+                <input type="radio" name="nivel" value="medio">
+                <span class="nivel-conteudo"><strong>Médio</strong><span>Números de 1 a 100</span><small>10 tentativas</small></span>
+            </label>
+            <label class="nivel dificil">
+                <input type="radio" name="nivel" value="dificil">
+                <span class="nivel-conteudo"><strong>Difícil</strong><span>Números de 1 a 1000</span><small>15 tentativas</small></span>
+            </label>
+        </fieldset>
+        <button type="submit" id="botao-comecar">Começar o desafio →</button></form>
+        <p class="nota">Cada palpite conta como uma tentativa. Faça valer!</p>
+    </main>
+</body>
+</html>
+
