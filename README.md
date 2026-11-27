@@ -16,18 +16,6 @@ A cada erro, o jogo avisa se o número secreto é **maior** ou **menor** que o s
 
 > 💡 Palpite fora do intervalo ou entrada inválida? Nenhuma tentativa é descontada. Aqui, só chute válido entra na conta.
 
-## 🚀 Do clone ao primeiro palpite
-
-Você precisa do **SDK do .NET 10** instalado.
-
-```bash
-git clone https://github.com/gui-ribcosta/GuessTheNumber.git
-cd GuessTheNumber
-dotnet run --launch-profile http
-```
-
-Abra [localhost:5107](http://localhost:5107), escolha um nível e deixe a intuição trabalhar. Ou a lógica. A lógica costuma ajudar. 😄
-
 ## 🧩 Por trás do ponto de interrogação
 
 Sem banco de dados e sem JavaScript: as regras rodam no servidor, e as telas usam Razor Pages, HTML e CSS.
